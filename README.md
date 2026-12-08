@@ -1,4 +1,3 @@
-# kanchanwalks-spec.github.io
 # My Works
 
 A selection of my digital projects across software, e-commerce, and travel.
